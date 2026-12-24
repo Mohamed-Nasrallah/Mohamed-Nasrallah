@@ -54,7 +54,7 @@ Built and tested in **Cisco Packet Tracer**: VLANs and trunking, Router-on-a-Sti
 
 ### 🐧 Linux & Command Line
 
-Everyday Linux commands, server environment setup, and checking services and connections from the terminal, mostly over SSH with MobaXterm.
+Everyday Linux commands, server environment setup, and checking services and connections from the terminal, mostly over SSH with MobaXterm. Trained on this through Red Hat RH104 (Getting Started with Linux Fundamentals), not picked up on my own.
 
 ### 🚀 Languages
 
@@ -79,13 +79,20 @@ C++ and Python with object-oriented basics - classes, inheritance, polymorphism,
 
 ---
 
+## 📜 Certifications
+
+- **NTI (National Telecommunication Institute)** - AWS Cloud Solutions Architect, 120 hours, Aug-Sep 2026
+- **Red Hat Training** - Getting Started with Linux Fundamentals (RH104 - RHA) v9.1, April 2026, 16 credit hours
+
+---
+
 ## 📂 Featured Projects
 
 | Project | Description | Tech |
 |--------|------------|------|
 | **Highly Available & Auto-Scalable Web Architecture on AWS**<br>*(group project)* | A web setup that stays available and scales itself: an Application Load Balancer in front of EC2 instances in an Auto Scaling Group, CloudWatch driving the scaling, load tests with ApacheBench, and a health-check problem we had to chase down before scaling behaved. | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![ALB](https://img.shields.io/badge/ALB-8C4FFF?style=flat) ![Auto%20Scaling](https://img.shields.io/badge/Auto%20Scaling-FF9900?style=flat) ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat) |
 | **Hotel Reception Network**<br>*(Packet Tracer simulation)* | A hotel network with a head office, a remote admin site, servers, client machines and IP phones, split into separate VLANs for reception, management, staff, guests, servers and voice - with inter-VLAN routing, DHCP, DNS, OSPF, NAT/PAT and ACLs, plus SSH, Port Security and STP. | ![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white) ![VLAN](https://img.shields.io/badge/VLAN-4B8BBE?style=flat) ![OSPF](https://img.shields.io/badge/OSPF-2E7D32?style=flat) |
-| [AutoMate](https://github.com/Mohamed-Nasrallah/AutoMate)<br>*(mobile app course project)* | An Android app for car owners: choose the part you need on a rotatable 3D car model (Nissan Sunny 2025 / N17), with an AI idea for spotting the damaged part from a photo, repair guidance, and a request for a home technician. | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) |
+| **AutoMate**<br>*(mobile app course project)* | An Android app for car owners: choose the part you need on a rotatable 3D car model (Nissan Sunny 2025 / N17), with an AI idea for spotting the damaged part from a photo, repair guidance, and a request for a home technician. | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) |
 | [IoT-Hardware-Compatibility-Advisor](https://github.com/Mohamed-Nasrallah/IoT-Hardware-Compatibility-Advisor) | An OWL 2 ontology that lets the HermiT reasoner decide whether IoT hardware pairings are safe - voltage levels, protocols, current draw, level shifters, external power - with a Streamlit app that runs the reasoner live. Four-person course team project (CF321). | ![OWL 2](https://img.shields.io/badge/OWL%202-4B0082?style=flat) ![HermiT](https://img.shields.io/badge/HermiT-1B4A7A?style=flat) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) |
 | [Trash2Cash](https://github.com/Mohamed-Nasrallah/Trash2Cash) | A recycling rewards platform: users book bag pickups, collect points and redeem vouchers, while admins manage plans, trucks and bookings from a dashboard. Express REST API with JWT auth over SQL Server, and a browser-JavaScript frontend. | ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
 | [AUC-University-Path-Finder](https://github.com/Mohamed-Nasrallah/AUC-University-Path-Finder) | A campus navigation demo for the AUC New Cairo campus, with A* written from scratch (heapq, no built-in solver), blocked-path rerouting and a step-by-step expansion trace in Streamlit. The demo graph is labelled as illustrative, and the tests check A* costs against Dijkstra. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white) |
