@@ -83,6 +83,7 @@ C++ and Python with object-oriented basics - classes, inheritance, polymorphism,
 
 - **NTI (National Telecommunication Institute)** - AWS Cloud Solutions Architect, 120 hours, Aug-Sep 2026
 - **Red Hat Training** - Getting Started with Linux Fundamentals (RH104 - RHA) v9.1, April 2026, 16 credit hours
+- **Oracle Academy** - Database Foundations, Award of Completion, 14 May 2026
 
 ---
 
