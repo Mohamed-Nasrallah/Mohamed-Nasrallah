@@ -81,12 +81,13 @@ C++ and Python with object-oriented basics - classes, inheritance, polymorphism,
 
 ## 📜 Certifications
 
-- **NTI (National Telecommunication Institute)** - AWS Cloud Solutions Architect, 120 hours, Aug-Sep 2026
+- **NTI (National Telecommunication Institute)** - AWS Cloud Solutions Architect, 120 hours, 29 August - 23 September 2026
 - **Red Hat Training** - Getting Started with Linux Fundamentals (RH104 - RHA) v9.1, April 2026, 16 credit hours
 - **Oracle Academy** - Database Foundations, Award of Completion, 14 May 2026
 - **Innovation University** - Mobile Application Development, 30 training hours, October 2025 - January 2026
 - **ITI Mahara-Tech** - ISTQB Foundation Level V4.0, From Basics to Certification (14 hours 9 minutes), with shorter courses in software testing: Introduction to Software Testing Concepts & Techniques (1 hour 20 minutes), ISTQB Foundation Level short course (2 hours 20 minutes) and Effective Test Case and Bug Report Writing (50 minutes), December 2026
 - **Data** - Saylor University: PRDV200 Communicating with Data, 9 hours (0.9 CEU), October 2026; World Bank Group Data Academy: Fundamentals of Data Visualization, October 2026
+- **Mechanical and Electrical Research Institute** - Digital Transformation Towards Smart Water Management Systems Using IoT, SCADA, AI, and GIS, Certificate of Completion, signed by Prof. Noha Kamal, Director of the Institute
 
 ---
 
