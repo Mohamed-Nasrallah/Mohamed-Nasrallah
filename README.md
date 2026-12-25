@@ -15,7 +15,7 @@ I'm a third-year Computer Science student at the Faculty of Computers and Inform
 * 🎓 Third-year Computer Science student at FCIT, Innovation University, Egypt - expected graduation 2028
 * 🏅 Top 10 of the Computer Science cohort, CGPA 3.54
 * ☁️ Working toward a Cloud Engineer path, with AWS, Linux and networking side by side
-* 🌍 Based in Shibin El Qanater, Egypt
+* 🌍 Based in Shibin El-Qanater, Egypt
 * 🧠 Also drawn to AI and algorithms - a few of my course projects are search and knowledge-reasoning work
 * 🗣️ Languages: Arabic (Native), English (intermediate)
 * 📚 Learning by doing: NTI AWS training, Cisco Packet Tracer labs, and course projects
