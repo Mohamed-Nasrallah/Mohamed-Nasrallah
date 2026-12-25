@@ -6,17 +6,18 @@
 
 Welcome to my GitHub profile!
 
-I'm a second-level Computer Science student at the Faculty of Computers and Information Technology (FCIT), Innovation University, in Egypt, and I'm heading toward cloud engineering. Most of what I know comes from hands-on labs, NTI training and university projects rather than from a job: a load-balanced setup on AWS, a segmented hotel network in Packet Tracer, an A* search written from scratch for a course. I try to keep every project honest about what it does and what it taught me.
+I'm a third-year Computer Science student at the Faculty of Computers and Information Technology (FCIT), Innovation University, in Egypt, and I'm heading toward cloud engineering. Most of what I know comes from hands-on labs, NTI training and university projects rather than from a job: a load-balanced setup on AWS, a segmented hotel network in Packet Tracer, an A* search written from scratch for a course. I try to keep every project honest about what it does and what it taught me. The longer version of all this, with the certificates and the project write-ups, is at [mohamed-nasrallah.github.io](https://mohamed-nasrallah.github.io/).
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 Second-level Computer Science student at FCIT, Innovation University, Egypt
+* 🎓 Third-year Computer Science student at FCIT, Innovation University, Egypt - expected graduation 2028
+* 🏅 Top 10 of the Computer Science cohort, CGPA 3.54
 * ☁️ Working toward a Cloud Engineer path, with AWS, Linux and networking side by side
 * 🌍 Based in Egypt
 * 🧠 Also drawn to AI and algorithms - a few of my course projects are search and knowledge-reasoning work
-* 🗣️ Languages: Arabic (Native), English
+* 🗣️ Languages: Arabic (Native), English (intermediate)
 * 📚 Learning by doing: NTI AWS training, Cisco Packet Tracer labs, and course projects
 
 ---
@@ -88,6 +89,7 @@ C++ and Python with object-oriented basics - classes, inheritance, polymorphism,
 - **ITI Mahara-Tech** - ISTQB Foundation Level V4.0, From Basics to Certification (14 hours 9 minutes), with shorter courses in software testing: Introduction to Software Testing Concepts & Techniques (1 hour 20 minutes), ISTQB Foundation Level short course (2 hours 20 minutes) and Effective Test Case and Bug Report Writing (50 minutes), December 2026
 - **Data** - Saylor University: PRDV200 Communicating with Data, 9 hours (0.9 CEU), October 2026; World Bank Group Data Academy: Fundamentals of Data Visualization, October 2026
 - **Mechanical and Electrical Research Institute** - Digital Transformation Towards Smart Water Management Systems Using IoT, SCADA, AI, and GIS, Certificate of Completion, signed by Prof. Noha Kamal, Director of the Institute
+- **BEDO - The Egyptian Company for Developing Education Technologies** - Production Engineering & Manufacturing Processes, practical workshops in the R&D center and on the factory production lines, Certificate of Attendance, 17 August 2026
 
 ---
 
@@ -109,6 +111,7 @@ C++ and Python with object-oriented basics - classes, inheritance, polymorphism,
 
 * 💼 LinkedIn: [Mohamed Nasrallah Hassan](https://www.linkedin.com/in/mohamed-nasrallah-hassan)
 * 🐙 GitHub: [@Mohamed-Nasrallah](https://github.com/Mohamed-Nasrallah)
+* 🌐 Portfolio: [mohamed-nasrallah.github.io](https://mohamed-nasrallah.github.io/)
 
 ---
 
